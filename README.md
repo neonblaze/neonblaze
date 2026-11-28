@@ -28,3 +28,7 @@ Selected approaches and reusable artifacts for planning, decision-making, govern
 ## A note about this profile
 
 A public overview does not imply that source code is publicly available or that an exploratory capability has been released. I distinguish between ideas, working prototypes, demonstrated features, and production-ready systems.
+
+---
+
+Building software at [Pupfish Soft](https://pupfishsoft.com), a Principal Works Group studio.
