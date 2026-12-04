@@ -31,4 +31,4 @@ A public overview does not imply that source code is publicly available or that 
 
 ---
 
-Building software at [Pupfish Soft](https://pupfishsoft.com), a Principal Works Group studio.
+Building software at [PupfishSoft](https://pupfishsoft.com), a Principal Works Group studio.
